@@ -1,0 +1,23 @@
+{
+  "name": "lohit",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "lohit": "./src/cli/index.ts"
+  },
+  "scripts": {
+    "lohit": "bun run src/cli/index.ts",
+    "test": "bun test",
+    "test:core": "bun test ./src/provider ./src/policy ./src/config ./src/session",
+    "test:you": "bun test ./src/tool ./src/agent",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "bun-types": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}

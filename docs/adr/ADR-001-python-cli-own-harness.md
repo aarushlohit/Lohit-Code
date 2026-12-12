@@ -1,6 +1,6 @@
 # ADR-001: Python, CLI-first, independently written agent harness
 
-- **Status:** Proposed (awaiting maintainer acceptance)
+- **Status:** **Superseded by ADR-003** (2026-12-12): the maintainer chose TypeScript + Bun. The "own harness, no orchestration frameworks" decision (point 3) still applies.
 - **Date:** 2026-12-12
 - **Blueprint sections:** §1, §4, §23
 

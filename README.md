@@ -1,8 +1,17 @@
 # Lohit Code (working name)
 
-A learning-first, open-source terminal coding agent that uses free cloud model allowances
-through an external OmniRoute gateway. **No agent functionality exists yet.**
+An open-source terminal coding agent with an OpenCode-class architecture: streaming, tool-using,
+session-persistent. It runs on **free** cloud model allowances through an OmniRoute gateway you control.
+It is independently written, learning-first, and makes no parity claims.
 
-- Project contract: the blueprint (add it as `docs/BLUEPRINT.md`)
+```bash
+bun install
+bun run lohit --help
+```
+
+**Status: milestone 1.** Plumbing is done and tested (provider streaming, free-only guard, config, sessions,
+CLI). The AI core (tool registry, `read` tool, agent loop) is being written by the maintainer: see
+[EXERCISES.md](EXERCISES.md).
+
 - Decisions: [`docs/adr/`](docs/adr/) · Progress: [`docs/STATUS.md`](docs/STATUS.md)
-- Current lesson: [`labs/lab00_logits_softmax/`](labs/lab00_logits_softmax/README.md)
+- Upstream research: [`docs/upstream/`](docs/upstream/)
