@@ -18,5 +18,5 @@ _Updated 2026-12-12. Nothing counts as "done" without evidence._
 | M4: MCP, AGENTS.md, custom agents/commands, compaction | — | Planned | ADR-003 |
 
 ## Open decisions
-1. Final name (working name: Lohit Code / `lohit`). 2. License (Apache-2.0 recommended).
+1. Final name (working name: Lohit Code / `lohit`). 2. ~~License~~ **Decided: Apache-2.0** (LICENSE in repo).
 3. First real allowlisted model (free, documented hard stop, native tool calling).
